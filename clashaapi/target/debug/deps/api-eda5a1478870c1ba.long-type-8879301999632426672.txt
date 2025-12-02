@@ -1,0 +1,2 @@
+fn(axum::extract::State<Pool<MySql>>, axum::Json<CreatePledge>) -> impl std::future::Future<Output = std::result::Result<axum::Json<Pledge>, axum::http::StatusCode>> {create_pledge}
+fn(axum::extract::State<Pool<MySql>>, axum::Json<CreatePledge>) -> impl std::future::Future<Output = std::result::Result<axum::Json<Pledge>, axum::http::StatusCode>> {create_pledge}: Handler<_, Pool<MySql>>
